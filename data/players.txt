@@ -1,0 +1,8 @@
+1,Virat Kohli,Batsman,2000000
+2,Jasprit Bumrah,Bowler,1500000
+3,Hardik Pandya,All-rounder,1800000
+4,Rohit Sharma,Batsman,1900000
+5,MS Dhoni,Wicketkeeper,1200000
+6,Rashid Khan,Bowler,1600000
+7,Glenn Maxwell,All-rounder,1400000
+8,AB de Villiers,Batsman,1700000

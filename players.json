@@ -1,0 +1,3162 @@
+{
+  "IPL": [
+    {
+      "name": "Jasprit Bumrah",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 120,
+        "runs": 57,
+        "avg": "7.1",
+        "sr": "60.0",
+        "wkts": 145,
+        "econ": "7.4",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Rashid Khan",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 109,
+        "runs": 443,
+        "avg": "12.3",
+        "sr": "137.5",
+        "wkts": 139,
+        "econ": "6.6",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Glenn Maxwell",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 96,
+        "runs": 227,
+        "avg": "13.9",
+        "sr": "17.5",
+        "wkts": 53,
+        "econ": "8.8",
+        "exp": "4Y"
+      }
+    },
+    {
+      "name": "Quinton de",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 92,
+        "runs": 142,
+        "avg": "14.2",
+        "sr": "15.5",
+        "wkts": 139,
+        "econ": "8.8",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Deepak Chahar",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 74,
+        "runs": 376,
+        "avg": "14.2",
+        "sr": "17.5",
+        "wkts": 86,
+        "econ": "9.3",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Andre Russell",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 84,
+        "runs": 264,
+        "avg": "13.1",
+        "sr": "16.9",
+        "wkts": 128,
+        "econ": "9.7",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Mohammed Shami",
+      "role": "Bowler",
+      "base": 100,
+      "stats": {
+        "mat": 98,
+        "runs": 315,
+        "avg": "13.6",
+        "sr": "19.6",
+        "wkts": 137,
+        "econ": "10.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Bhuvneshwar Kumar",
+      "role": "Bowler",
+      "base": 100,
+      "stats": {
+        "mat": 99,
+        "runs": 170,
+        "avg": "11.1",
+        "sr": "19.9",
+        "wkts": 116,
+        "econ": "9.3",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Nitish Rana",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 113,
+        "runs": 371,
+        "avg": "14.4",
+        "sr": "17.5",
+        "wkts": 59,
+        "econ": "9.7",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Faf du",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 101,
+        "runs": 305,
+        "avg": "14.4",
+        "sr": "18.9",
+        "wkts": 61,
+        "econ": "8.1",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Prithvi Shaw",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 47,
+        "runs": 385,
+        "avg": "10.7",
+        "sr": "17.3",
+        "wkts": 149,
+        "econ": "9.1",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Venkatesh Iyer",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 58,
+        "runs": 325,
+        "avg": "10.6",
+        "sr": "17.1",
+        "wkts": 101,
+        "econ": "8.5",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Axar Patel",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 130,
+        "runs": 188,
+        "avg": "12.5",
+        "sr": "19.6",
+        "wkts": 196,
+        "econ": "7.4",
+        "exp": "18Y"
+      }
+    },
+    {
+      "name": "Mohammed Siraj",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 109,
+        "runs": 128,
+        "avg": "11.3",
+        "sr": "17.0",
+        "wkts": 178,
+        "econ": "7.7",
+        "exp": "20Y"
+      }
+    },
+    {
+      "name": "Yuzvendra Chahal",
+      "role": "Bowler",
+      "base": 100,
+      "stats": {
+        "mat": 50,
+        "runs": 191,
+        "avg": "11.0",
+        "sr": "20.0",
+        "wkts": 120,
+        "econ": "9.6",
+        "exp": "4Y"
+      }
+    },
+    {
+      "name": "Suryakumar Yadav",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 74,
+        "runs": 146,
+        "avg": "14.5",
+        "sr": "19.7",
+        "wkts": 98,
+        "econ": "8.2",
+        "exp": "4Y"
+      }
+    },
+    {
+      "name": "Rahul Tripathi",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 52,
+        "runs": 142,
+        "avg": "13.8",
+        "sr": "15.3",
+        "wkts": 106,
+        "econ": "8.1",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "KL Rahul",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 42,
+        "runs": 200,
+        "avg": "13.7",
+        "sr": "16.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Shubman Gill",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 88,
+        "runs": 341,
+        "avg": "14.5",
+        "sr": "18.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Rohit Sharma",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 50,
+        "runs": 109,
+        "avg": "11.6",
+        "sr": "17.4",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Shreyas Iyer",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 103,
+        "runs": 250,
+        "avg": "14.4",
+        "sr": "16.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Rinku Singh",
+      "role": "Batsman",
+      "base": 50,
+      "stats": {
+        "mat": 81,
+        "runs": 250,
+        "avg": "13.7",
+        "sr": "15.6",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Devdutt Padikkal",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 67,
+        "runs": 352,
+        "avg": "13.2",
+        "sr": "18.3",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Virat Kohli",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 237,
+        "runs": 7263,
+        "avg": "37.2",
+        "sr": "130.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "16Y"
+      }
+    },
+    {
+      "name": "David Warner",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 176,
+        "runs": 6397,
+        "avg": "41.5",
+        "sr": "139.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "15Y"
+      }
+    },
+    {
+      "name": "Sunil Narine",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 164,
+        "runs": 4860,
+        "avg": "47.7",
+        "sr": "146.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Dinesh Karthik",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 92,
+        "runs": 4273,
+        "avg": "30.6",
+        "sr": "132.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Shardul Thakur",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 60,
+        "runs": 1518,
+        "avg": "33.7",
+        "sr": "132.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Varun Chakaravarthy",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 90,
+        "runs": 1511,
+        "avg": "33.2",
+        "sr": "129.2",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Yashasvi Jaiswal",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 140,
+        "runs": 3890,
+        "avg": "33.4",
+        "sr": "139.5",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Hardik Pandya",
+      "role": "All-Rounder",
+      "base": 200,
+      "stats": {
+        "mat": 73,
+        "runs": 337,
+        "avg": "14.9",
+        "sr": "19.4",
+        "wkts": 147,
+        "econ": "9.2",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Ravindra Jadeja",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 226,
+        "runs": 2692,
+        "avg": "26.3",
+        "sr": "128.5",
+        "wkts": 152,
+        "econ": "7.6",
+        "exp": "16Y"
+      }
+    },
+    {
+      "name": "Shikhar Dhawan",
+      "role": "All-Rounder",
+      "base": 100,
+      "stats": {
+        "mat": 116,
+        "runs": 1100,
+        "avg": "32.4",
+        "sr": "137.9",
+        "wkts": 78,
+        "econ": "8.2",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Ravi Ashwin",
+      "role": "All-Rounder",
+      "base": 50,
+      "stats": {
+        "mat": 112,
+        "runs": 805,
+        "avg": "25.3",
+        "sr": "150.0",
+        "wkts": 45,
+        "econ": "7.6",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Mayank Agarwal",
+      "role": "All-Rounder",
+      "base": 100,
+      "stats": {
+        "mat": 235,
+        "runs": 3680,
+        "avg": "30.9",
+        "sr": "150.4",
+        "wkts": 66,
+        "econ": "8.9",
+        "exp": "18Y"
+      }
+    },
+    {
+      "name": "Ishan Kishan",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 111,
+        "runs": 143,
+        "avg": "13.1",
+        "sr": "19.8",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Sanju Samson",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 44,
+        "runs": 361,
+        "avg": "13.7",
+        "sr": "15.5",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Jos Buttler",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 74,
+        "runs": 180,
+        "avg": "14.6",
+        "sr": "18.8",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "MS Dhoni",
+      "role": "Wicketkeeper",
+      "base": 200,
+      "stats": {
+        "mat": 75,
+        "runs": 199,
+        "avg": "14.5",
+        "sr": "18.6",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Rishabh Pant",
+      "role": "Wicketkeeper",
+      "base": 200,
+      "stats": {
+        "mat": 45,
+        "runs": 324,
+        "avg": "11.1",
+        "sr": "16.2",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Arshdeep Singh",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 82,
+        "runs": 2943,
+        "avg": "47.0",
+        "sr": "145.6",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Kuldeep Yadav",
+      "role": "Wicketkeeper",
+      "base": 200,
+      "stats": {
+        "mat": 126,
+        "runs": 5617,
+        "avg": "49.5",
+        "sr": "143.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "13Y"
+      }
+    }
+  ],
+  "LEGENDS": [
+    {
+      "name": "Graeme Smith",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 102,
+        "runs": 162,
+        "avg": "13.4",
+        "sr": "15.2",
+        "wkts": 101,
+        "econ": "8.6",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Viv Richards",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 83,
+        "runs": 272,
+        "avg": "11.8",
+        "sr": "17.4",
+        "wkts": 178,
+        "econ": "7.8",
+        "exp": "18Y"
+      }
+    },
+    {
+      "name": "Sunil Gavaskar",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 43,
+        "runs": 250,
+        "avg": "10.7",
+        "sr": "19.3",
+        "wkts": 73,
+        "econ": "8.5",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "VVS Laxman",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 53,
+        "runs": 198,
+        "avg": "13.0",
+        "sr": "16.0",
+        "wkts": 129,
+        "econ": "9.5",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Curtly Ambrose",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 111,
+        "runs": 215,
+        "avg": "11.4",
+        "sr": "19.9",
+        "wkts": 106,
+        "econ": "9.8",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Shane Warne",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 85,
+        "runs": 379,
+        "avg": "12.8",
+        "sr": "15.7",
+        "wkts": 96,
+        "econ": "8.4",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Kevin Pietersen",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 96,
+        "runs": 291,
+        "avg": "14.9",
+        "sr": "17.4",
+        "wkts": 139,
+        "econ": "7.6",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Chaminda Vaas",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 59,
+        "runs": 112,
+        "avg": "13.4",
+        "sr": "15.1",
+        "wkts": 97,
+        "econ": "9.6",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Kumar Sangakkara",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 45,
+        "runs": 287,
+        "avg": "14.7",
+        "sr": "16.5",
+        "wkts": 74,
+        "econ": "9.1",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Shivnarine Chanderpaul",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 97,
+        "runs": 334,
+        "avg": "10.9",
+        "sr": "15.3",
+        "wkts": 131,
+        "econ": "8.7",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Muttiah Muralitharan",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 100,
+        "runs": 147,
+        "avg": "10.5",
+        "sr": "18.0",
+        "wkts": 58,
+        "econ": "8.8",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Ian Botham",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 86,
+        "runs": 127,
+        "avg": "11.3",
+        "sr": "15.4",
+        "wkts": 51,
+        "econ": "9.9",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Michael Bevan",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 102,
+        "runs": 123,
+        "avg": "10.7",
+        "sr": "18.5",
+        "wkts": 98,
+        "econ": "9.4",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Sachin Tendulkar",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 97,
+        "runs": 324,
+        "avg": "12.3",
+        "sr": "18.4",
+        "wkts": 137,
+        "econ": "7.1",
+        "exp": "14Y"
+      }
+    },
+    {
+      "name": "Chris Cairns",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 81,
+        "runs": 344,
+        "avg": "14.7",
+        "sr": "19.6",
+        "wkts": 142,
+        "econ": "8.1",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Jacques Kallis",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 142,
+        "runs": 229,
+        "avg": "13.0",
+        "sr": "17.1",
+        "wkts": 81,
+        "econ": "8.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Herschelle Gibbs",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 63,
+        "runs": 290,
+        "avg": "12.6",
+        "sr": "15.8",
+        "wkts": 67,
+        "econ": "9.2",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Chris Gayle",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 64,
+        "runs": 120,
+        "avg": "10.4",
+        "sr": "15.7",
+        "wkts": 142,
+        "econ": "6.6",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Richard Hadlee",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 67,
+        "runs": 111,
+        "avg": "14.3",
+        "sr": "19.5",
+        "wkts": 96,
+        "econ": "8.2",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Jason Gillespie",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 74,
+        "runs": 297,
+        "avg": "14.1",
+        "sr": "20.0",
+        "wkts": 87,
+        "econ": "8.2",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Yousuf Youhana",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 106,
+        "runs": 210,
+        "avg": "13.7",
+        "sr": "16.3",
+        "wkts": 131,
+        "econ": "9.7",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Matthew Hayden",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 62,
+        "runs": 213,
+        "avg": "13.5",
+        "sr": "18.9",
+        "wkts": 137,
+        "econ": "9.4",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Brendon McCullum",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 59,
+        "runs": 238,
+        "avg": "13.9",
+        "sr": "18.5",
+        "wkts": 82,
+        "econ": "9.2",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Brett Lee",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 78,
+        "runs": 151,
+        "avg": "14.2",
+        "sr": "16.5",
+        "wkts": 80,
+        "econ": "9.4",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Sanath Jayasuriya",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 100,
+        "runs": 182,
+        "avg": "12.1",
+        "sr": "15.2",
+        "wkts": 219,
+        "econ": "8.4",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Andrew Symonds",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 51,
+        "runs": 320,
+        "avg": "10.9",
+        "sr": "16.7",
+        "wkts": 83,
+        "econ": "9.9",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Shoaib Akhtar",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 69,
+        "runs": 241,
+        "avg": "10.7",
+        "sr": "18.2",
+        "wkts": 125,
+        "econ": "7.3",
+        "exp": "20Y"
+      }
+    },
+    {
+      "name": "Sourav Ganguly",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 116,
+        "runs": 2215,
+        "avg": "26.3",
+        "sr": "130.2",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Glenn McGrath",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 146,
+        "runs": 2692,
+        "avg": "47.4",
+        "sr": "158.8",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Kapil Dev",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 133,
+        "runs": 3919,
+        "avg": "28.2",
+        "sr": "128.3",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Freddie Flintoff",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 130,
+        "runs": 3803,
+        "avg": "27.5",
+        "sr": "122.7",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Wasim Akram",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 200,
+        "runs": 4876,
+        "avg": "47.5",
+        "sr": "152.3",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Courtney Walsh",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 135,
+        "runs": 3429,
+        "avg": "44.3",
+        "sr": "159.6",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Saqlain Mushtaq",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 81,
+        "runs": 4496,
+        "avg": "27.3",
+        "sr": "128.7",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Mahela Jayawardene",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 140,
+        "runs": 2466,
+        "avg": "44.8",
+        "sr": "150.3",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Anil Kumble",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 147,
+        "runs": 3612,
+        "avg": "33.9",
+        "sr": "122.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Adam Gilchrist",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 71,
+        "runs": 1753,
+        "avg": "29.2",
+        "sr": "128.2",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Makhaya Ntini",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 123,
+        "runs": 2272,
+        "avg": "32.9",
+        "sr": "131.7",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Imran Khan",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 60,
+        "runs": 4288,
+        "avg": "30.2",
+        "sr": "137.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Daniel Vettori",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 117,
+        "runs": 4014,
+        "avg": "29.5",
+        "sr": "130.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Stephen Fleming",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 129,
+        "runs": 1525,
+        "avg": "27.2",
+        "sr": "126.3",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Waqar Younis",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 120,
+        "runs": 2323,
+        "avg": "34.5",
+        "sr": "142.3",
+        "wkts": 86,
+        "econ": "7.5",
+        "exp": "3Y"
+      }
+    },
+    {
+      "name": "Shaun Pollock",
+      "role": "All-Rounder",
+      "base": 50,
+      "stats": {
+        "mat": 158,
+        "runs": 870,
+        "avg": "28.6",
+        "sr": "138.0",
+        "wkts": 57,
+        "econ": "9.3",
+        "exp": "14Y"
+      }
+    },
+    {
+      "name": "Brian Lara",
+      "role": "All-Rounder",
+      "base": 50,
+      "stats": {
+        "mat": 167,
+        "runs": 1723,
+        "avg": "28.9",
+        "sr": "137.0",
+        "wkts": 47,
+        "econ": "7.7",
+        "exp": "14Y"
+      }
+    },
+    {
+      "name": "Virender Sehwag",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 86,
+        "runs": 2057,
+        "avg": "34.7",
+        "sr": "156.4",
+        "wkts": 108,
+        "econ": "8.3",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Ricky Ponting",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 176,
+        "runs": 2716,
+        "avg": "25.2",
+        "sr": "144.5",
+        "wkts": 100,
+        "econ": "8.5",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Inzamam-ul-Haq",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 70,
+        "runs": 4320,
+        "avg": "31.1",
+        "sr": "126.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Ramnaresh Sarwan",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 120,
+        "runs": 2815,
+        "avg": "29.2",
+        "sr": "137.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Allan Donald",
+      "role": "Wicketkeeper",
+      "base": 100,
+      "stats": {
+        "mat": 118,
+        "runs": 1530,
+        "avg": "25.6",
+        "sr": "132.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Rahul Dravid",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 130,
+        "runs": 3541,
+        "avg": "25.8",
+        "sr": "139.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    }
+  ],
+  "INT_T20": [
+    {
+      "name": "Rashid Khan",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 109,
+        "runs": 443,
+        "avg": "12.3",
+        "sr": "137.5",
+        "wkts": 139,
+        "econ": "6.6",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Shaheen Afridi",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 52,
+        "runs": 78,
+        "avg": "10.0",
+        "sr": "120.0",
+        "wkts": 64,
+        "econ": "7.6",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Pat Cummins",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 42,
+        "runs": 379,
+        "avg": "18.9",
+        "sr": "152.2",
+        "wkts": 45,
+        "econ": "8.5",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Mitchell Starc",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 27,
+        "runs": 96,
+        "avg": "12.0",
+        "sr": "100.0",
+        "wkts": 34,
+        "econ": "7.1",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Trent Boult",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 88,
+        "runs": 13,
+        "avg": "2.0",
+        "sr": "50.0",
+        "wkts": 105,
+        "econ": "8.2",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Marcus Stoinis",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 116,
+        "runs": 269,
+        "avg": "12.7",
+        "sr": "16.4",
+        "wkts": 138,
+        "econ": "9.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Daryl Mitchell",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 52,
+        "runs": 388,
+        "avg": "14.7",
+        "sr": "19.7",
+        "wkts": 127,
+        "econ": "8.4",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Anrich Nortje",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 72,
+        "runs": 377,
+        "avg": "10.3",
+        "sr": "19.0",
+        "wkts": 113,
+        "econ": "8.7",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Adam Zampa",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 75,
+        "runs": 216,
+        "avg": "14.9",
+        "sr": "18.8",
+        "wkts": 205,
+        "econ": "7.9",
+        "exp": "18Y"
+      }
+    },
+    {
+      "name": "Devon Conway",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 89,
+        "runs": 277,
+        "avg": "13.8",
+        "sr": "18.9",
+        "wkts": 52,
+        "econ": "9.2",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Josh Little",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 95,
+        "runs": 298,
+        "avg": "10.8",
+        "sr": "18.4",
+        "wkts": 148,
+        "econ": "9.9",
+        "exp": "4Y"
+      }
+    },
+    {
+      "name": "Blessing Muzarabani",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 110,
+        "runs": 307,
+        "avg": "11.4",
+        "sr": "17.8",
+        "wkts": 62,
+        "econ": "9.5",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Tim David",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 60,
+        "runs": 318,
+        "avg": "13.2",
+        "sr": "15.3",
+        "wkts": 118,
+        "econ": "9.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "David Miller",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 52,
+        "runs": 315,
+        "avg": "12.2",
+        "sr": "16.4",
+        "wkts": 135,
+        "econ": "9.5",
+        "exp": "4Y"
+      }
+    },
+    {
+      "name": "Aiden Markram",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 97,
+        "runs": 140,
+        "avg": "13.9",
+        "sr": "16.0",
+        "wkts": 146,
+        "econ": "9.3",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Maheesh Theekshana",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 65,
+        "runs": 231,
+        "avg": "13.1",
+        "sr": "19.9",
+        "wkts": 102,
+        "econ": "9.5",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Kyle Mayers",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 128,
+        "runs": 176,
+        "avg": "10.6",
+        "sr": "19.3",
+        "wkts": 117,
+        "econ": "7.8",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Kagiso Rabada",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 46,
+        "runs": 320,
+        "avg": "11.1",
+        "sr": "18.5",
+        "wkts": 123,
+        "econ": "9.9",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Harry Brook",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 118,
+        "runs": 391,
+        "avg": "13.0",
+        "sr": "17.3",
+        "wkts": 92,
+        "econ": "9.4",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Rilee Rossouw",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 109,
+        "runs": 139,
+        "avg": "11.4",
+        "sr": "19.1",
+        "wkts": 76,
+        "econ": "9.7",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Nicholas Pooran",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 95,
+        "runs": 312,
+        "avg": "12.4",
+        "sr": "16.0",
+        "wkts": 125,
+        "econ": "8.9",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Sandeep Lamichhane",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 58,
+        "runs": 182,
+        "avg": "13.4",
+        "sr": "18.0",
+        "wkts": 134,
+        "econ": "8.6",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Sam Curran",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 71,
+        "runs": 134,
+        "avg": "11.5",
+        "sr": "16.6",
+        "wkts": 97,
+        "econ": "8.7",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Dawid Malan",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 64,
+        "runs": 231,
+        "avg": "12.8",
+        "sr": "16.9",
+        "wkts": 66,
+        "econ": "9.3",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Jofra Archer",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 116,
+        "runs": 373,
+        "avg": "12.6",
+        "sr": "16.1",
+        "wkts": 134,
+        "econ": "8.6",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Mark Wood",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 41,
+        "runs": 230,
+        "avg": "11.3",
+        "sr": "17.8",
+        "wkts": 79,
+        "econ": "9.7",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Paul Stirling",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 159,
+        "runs": 172,
+        "avg": "13.9",
+        "sr": "18.4",
+        "wkts": 142,
+        "econ": "7.2",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Mohammad Rizwan",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 82,
+        "runs": 282,
+        "avg": "10.3",
+        "sr": "16.4",
+        "wkts": 110,
+        "econ": "9.7",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Babar Azam",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 104,
+        "runs": 3485,
+        "avg": "41.5",
+        "sr": "128.4",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Fazalhaq Farooqi",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 132,
+        "runs": 2703,
+        "avg": "26.1",
+        "sr": "126.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Mujeeb Ur",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 133,
+        "runs": 3984,
+        "avg": "30.1",
+        "sr": "130.3",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Jason Holder",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 51,
+        "runs": 3754,
+        "avg": "34.6",
+        "sr": "123.2",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Josh Hazlewood",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 134,
+        "runs": 3583,
+        "avg": "25.3",
+        "sr": "127.4",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Brandon King",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 146,
+        "runs": 3710,
+        "avg": "29.7",
+        "sr": "138.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Quinton de",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 51,
+        "runs": 2167,
+        "avg": "32.9",
+        "sr": "135.2",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Pathum Nissanka",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 207,
+        "runs": 4786,
+        "avg": "45.6",
+        "sr": "156.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Sikandar Raza",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 148,
+        "runs": 2160,
+        "avg": "34.3",
+        "sr": "137.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Litton Das",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 186,
+        "runs": 3641,
+        "avg": "49.5",
+        "sr": "145.5",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "14Y"
+      }
+    },
+    {
+      "name": "Alzarri Joseph",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 95,
+        "runs": 2400,
+        "avg": "45.3",
+        "sr": "144.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Wanindu Hasaranga",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 115,
+        "runs": 5866,
+        "avg": "42.0",
+        "sr": "148.2",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Tim Southee",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 96,
+        "runs": 3000,
+        "avg": "44.5",
+        "sr": "155.4",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Rovman Powell",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 52,
+        "runs": 4241,
+        "avg": "28.8",
+        "sr": "130.8",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Rahmanullah Gurbaz",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 81,
+        "runs": 2773,
+        "avg": "30.7",
+        "sr": "120.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Shakib Al",
+      "role": "All-Rounder",
+      "base": 100,
+      "stats": {
+        "mat": 71,
+        "runs": 793,
+        "avg": "19.8",
+        "sr": "124.5",
+        "wkts": 63,
+        "econ": "7.4",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Cameron Green",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 120,
+        "runs": 2461,
+        "avg": "32.3",
+        "sr": "154.4",
+        "wkts": 88,
+        "econ": "8.7",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Glenn Phillips",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 94,
+        "runs": 1292,
+        "avg": "25.5",
+        "sr": "145.5",
+        "wkts": 106,
+        "econ": "9.1",
+        "exp": "3Y"
+      }
+    },
+    {
+      "name": "Liam Livingstone",
+      "role": "All-Rounder",
+      "base": 100,
+      "stats": {
+        "mat": 131,
+        "runs": 1572,
+        "avg": "26.7",
+        "sr": "149.3",
+        "wkts": 61,
+        "econ": "9.5",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Travis Head",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 123,
+        "runs": 3986,
+        "avg": "30.5",
+        "sr": "123.7",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Mustafizur Rahman",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 132,
+        "runs": 4177,
+        "avg": "28.7",
+        "sr": "126.6",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    }
+  ],
+  "TEST": [
+    {
+      "name": "Jasprit Bumrah",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 120,
+        "runs": 57,
+        "avg": "7.1",
+        "sr": "60.0",
+        "wkts": 145,
+        "econ": "7.4",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Rashid Khan",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 109,
+        "runs": 443,
+        "avg": "12.3",
+        "sr": "137.5",
+        "wkts": 139,
+        "econ": "6.6",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Mayank Agarwal",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 81,
+        "runs": 191,
+        "avg": "10.3",
+        "sr": "19.1",
+        "wkts": 127,
+        "econ": "8.3",
+        "exp": "4Y"
+      }
+    },
+    {
+      "name": "Prithvi Shaw",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 104,
+        "runs": 332,
+        "avg": "13.0",
+        "sr": "16.0",
+        "wkts": 76,
+        "econ": "9.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Sunil Narine",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 115,
+        "runs": 289,
+        "avg": "12.7",
+        "sr": "18.8",
+        "wkts": 145,
+        "econ": "9.8",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Ravi Ashwin",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 96,
+        "runs": 262,
+        "avg": "12.8",
+        "sr": "18.3",
+        "wkts": 63,
+        "econ": "8.0",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Kuldeep Yadav",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 79,
+        "runs": 201,
+        "avg": "11.8",
+        "sr": "18.0",
+        "wkts": 110,
+        "econ": "9.0",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Rahul Tripathi",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 99,
+        "runs": 314,
+        "avg": "13.4",
+        "sr": "17.9",
+        "wkts": 116,
+        "econ": "8.8",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Varun Chakaravarthy",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 100,
+        "runs": 163,
+        "avg": "11.3",
+        "sr": "19.9",
+        "wkts": 61,
+        "econ": "9.8",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Shikhar Dhawan",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 102,
+        "runs": 202,
+        "avg": "15.0",
+        "sr": "15.7",
+        "wkts": 60,
+        "econ": "8.7",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Andre Russell",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 155,
+        "runs": 100,
+        "avg": "13.6",
+        "sr": "17.2",
+        "wkts": 154,
+        "econ": "7.7",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Nitish Rana",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 81,
+        "runs": 263,
+        "avg": "11.7",
+        "sr": "18.2",
+        "wkts": 76,
+        "econ": "9.8",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Venkatesh Iyer",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 92,
+        "runs": 193,
+        "avg": "14.3",
+        "sr": "20.0",
+        "wkts": 110,
+        "econ": "9.4",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Shardul Thakur",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 44,
+        "runs": 211,
+        "avg": "13.6",
+        "sr": "19.2",
+        "wkts": 63,
+        "econ": "9.3",
+        "exp": "4Y"
+      }
+    },
+    {
+      "name": "Suryakumar Yadav",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 41,
+        "runs": 207,
+        "avg": "10.6",
+        "sr": "16.0",
+        "wkts": 89,
+        "econ": "8.8",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Dinesh Karthik",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 79,
+        "runs": 252,
+        "avg": "11.9",
+        "sr": "18.3",
+        "wkts": 197,
+        "econ": "8.0",
+        "exp": "20Y"
+      }
+    },
+    {
+      "name": "Quinton de",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 67,
+        "runs": 128,
+        "avg": "14.2",
+        "sr": "18.1",
+        "wkts": 206,
+        "econ": "7.3",
+        "exp": "18Y"
+      }
+    },
+    {
+      "name": "Deepak Chahar",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 112,
+        "runs": 218,
+        "avg": "14.1",
+        "sr": "15.8",
+        "wkts": 211,
+        "econ": "7.0",
+        "exp": "18Y"
+      }
+    },
+    {
+      "name": "Mohammed Shami",
+      "role": "Bowler",
+      "base": 100,
+      "stats": {
+        "mat": 162,
+        "runs": 166,
+        "avg": "10.2",
+        "sr": "17.5",
+        "wkts": 81,
+        "econ": "8.1",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Bhuvneshwar Kumar",
+      "role": "Bowler",
+      "base": 100,
+      "stats": {
+        "mat": 113,
+        "runs": 2305,
+        "avg": "29.1",
+        "sr": "132.7",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Yuzvendra Chahal",
+      "role": "Bowler",
+      "base": 100,
+      "stats": {
+        "mat": 108,
+        "runs": 1965,
+        "avg": "28.6",
+        "sr": "151.6",
+        "wkts": 58,
+        "econ": "9.3",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Rinku Singh",
+      "role": "Batsman",
+      "base": 50,
+      "stats": {
+        "mat": 67,
+        "runs": 216,
+        "avg": "11.0",
+        "sr": "19.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Virat Kohli",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 57,
+        "runs": 156,
+        "avg": "10.2",
+        "sr": "15.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "David Warner",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 86,
+        "runs": 287,
+        "avg": "14.7",
+        "sr": "18.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "18Y"
+      }
+    },
+    {
+      "name": "Rohit Sharma",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 154,
+        "runs": 276,
+        "avg": "11.4",
+        "sr": "17.5",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Shubman Gill",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 104,
+        "runs": 248,
+        "avg": "14.6",
+        "sr": "16.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Devdutt Padikkal",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 54,
+        "runs": 342,
+        "avg": "12.3",
+        "sr": "20.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "KL Rahul",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 118,
+        "runs": 4163,
+        "avg": "46.7",
+        "sr": "134.4",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Faf du",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 130,
+        "runs": 4133,
+        "avg": "36.9",
+        "sr": "134.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Yashasvi Jaiswal",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 138,
+        "runs": 4321,
+        "avg": "27.6",
+        "sr": "125.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Shreyas Iyer",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 102,
+        "runs": 3704,
+        "avg": "26.7",
+        "sr": "125.6",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Mohammed Siraj",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 105,
+        "runs": 2404,
+        "avg": "25.5",
+        "sr": "129.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Arshdeep Singh",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 97,
+        "runs": 3386,
+        "avg": "26.6",
+        "sr": "126.6",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Hardik Pandya",
+      "role": "All-Rounder",
+      "base": 200,
+      "stats": {
+        "mat": 44,
+        "runs": 355,
+        "avg": "13.1",
+        "sr": "18.1",
+        "wkts": 58,
+        "econ": "9.8",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Ravindra Jadeja",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 226,
+        "runs": 2692,
+        "avg": "26.3",
+        "sr": "128.5",
+        "wkts": 152,
+        "econ": "7.6",
+        "exp": "16Y"
+      }
+    },
+    {
+      "name": "Glenn Maxwell",
+      "role": "All-Rounder",
+      "base": 50,
+      "stats": {
+        "mat": 124,
+        "runs": 2719,
+        "avg": "25.2",
+        "sr": "157.6",
+        "wkts": 31,
+        "econ": "8.3",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Axar Patel",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 117,
+        "runs": 1788,
+        "avg": "33.3",
+        "sr": "135.3",
+        "wkts": 109,
+        "econ": "8.0",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Sanju Samson",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 99,
+        "runs": 264,
+        "avg": "11.3",
+        "sr": "18.3",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "MS Dhoni",
+      "role": "Wicketkeeper",
+      "base": 200,
+      "stats": {
+        "mat": 111,
+        "runs": 316,
+        "avg": "12.1",
+        "sr": "17.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Rishabh Pant",
+      "role": "Wicketkeeper",
+      "base": 200,
+      "stats": {
+        "mat": 59,
+        "runs": 104,
+        "avg": "11.6",
+        "sr": "17.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Ishan Kishan",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 87,
+        "runs": 126,
+        "avg": "10.6",
+        "sr": "17.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Jos Buttler",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 117,
+        "runs": 4157,
+        "avg": "47.4",
+        "sr": "141.5",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "12Y"
+      }
+    }
+  ],
+  "MEGA": [
+    {
+      "name": "Jasprit Bumrah",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 120,
+        "runs": 57,
+        "avg": "7.1",
+        "sr": "60.0",
+        "wkts": 145,
+        "econ": "7.4",
+        "exp": "11Y"
+      }
+    },
+    {
+      "name": "Rashid Khan",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 109,
+        "runs": 443,
+        "avg": "12.3",
+        "sr": "137.5",
+        "wkts": 139,
+        "econ": "6.6",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Mohammed Shami",
+      "role": "Bowler",
+      "base": 100,
+      "stats": {
+        "mat": 70,
+        "runs": 378,
+        "avg": "13.0",
+        "sr": "15.9",
+        "wkts": 108,
+        "econ": "8.1",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Nitish Rana",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 105,
+        "runs": 168,
+        "avg": "11.5",
+        "sr": "16.8",
+        "wkts": 63,
+        "econ": "8.2",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Axar Patel",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 91,
+        "runs": 295,
+        "avg": "14.3",
+        "sr": "18.3",
+        "wkts": 138,
+        "econ": "7.5",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Glenn Maxwell",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 73,
+        "runs": 111,
+        "avg": "14.1",
+        "sr": "18.3",
+        "wkts": 144,
+        "econ": "7.0",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Shikhar Dhawan",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 101,
+        "runs": 178,
+        "avg": "10.6",
+        "sr": "16.1",
+        "wkts": 80,
+        "econ": "9.1",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Quinton de",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 80,
+        "runs": 240,
+        "avg": "12.7",
+        "sr": "19.6",
+        "wkts": 138,
+        "econ": "9.9",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Mayank Agarwal",
+      "role": "Bowler",
+      "base": 150,
+      "stats": {
+        "mat": 74,
+        "runs": 158,
+        "avg": "11.2",
+        "sr": "19.0",
+        "wkts": 82,
+        "econ": "9.7",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Yuzvendra Chahal",
+      "role": "Bowler",
+      "base": 100,
+      "stats": {
+        "mat": 99,
+        "runs": 154,
+        "avg": "13.3",
+        "sr": "19.3",
+        "wkts": 76,
+        "econ": "9.5",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Mohammed Siraj",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 52,
+        "runs": 352,
+        "avg": "12.6",
+        "sr": "19.4",
+        "wkts": 130,
+        "econ": "8.9",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Dinesh Karthik",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 58,
+        "runs": 378,
+        "avg": "11.7",
+        "sr": "18.7",
+        "wkts": 101,
+        "econ": "8.6",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Venkatesh Iyer",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 57,
+        "runs": 211,
+        "avg": "11.1",
+        "sr": "19.1",
+        "wkts": 128,
+        "econ": "9.9",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Sunil Narine",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 53,
+        "runs": 161,
+        "avg": "12.8",
+        "sr": "15.7",
+        "wkts": 129,
+        "econ": "8.7",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Arshdeep Singh",
+      "role": "Bowler",
+      "base": 200,
+      "stats": {
+        "mat": 41,
+        "runs": 397,
+        "avg": "10.8",
+        "sr": "16.4",
+        "wkts": 103,
+        "econ": "8.7",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Bhuvneshwar Kumar",
+      "role": "Bowler",
+      "base": 100,
+      "stats": {
+        "mat": 52,
+        "runs": 3334,
+        "avg": "31.7",
+        "sr": "132.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Shreyas Iyer",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 59,
+        "runs": 123,
+        "avg": "12.0",
+        "sr": "15.4",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Virat Kohli",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 102,
+        "runs": 293,
+        "avg": "11.6",
+        "sr": "18.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "David Warner",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 100,
+        "runs": 369,
+        "avg": "14.0",
+        "sr": "19.6",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Yashasvi Jaiswal",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 91,
+        "runs": 161,
+        "avg": "14.8",
+        "sr": "17.4",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "KL Rahul",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 111,
+        "runs": 344,
+        "avg": "14.2",
+        "sr": "17.4",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Rohit Sharma",
+      "role": "Batsman",
+      "base": 200,
+      "stats": {
+        "mat": 243,
+        "runs": 6211,
+        "avg": "29.6",
+        "sr": "130.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "16Y"
+      }
+    },
+    {
+      "name": "Devdutt Padikkal",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 57,
+        "runs": 1521,
+        "avg": "28.1",
+        "sr": "123.0",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Shubman Gill",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 91,
+        "runs": 2790,
+        "avg": "37.7",
+        "sr": "134.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Faf du",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 130,
+        "runs": 4133,
+        "avg": "36.9",
+        "sr": "134.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "12Y"
+      }
+    },
+    {
+      "name": "Varun Chakaravarthy",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 120,
+        "runs": 2123,
+        "avg": "27.6",
+        "sr": "133.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Prithvi Shaw",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 73,
+        "runs": 1688,
+        "avg": "33.4",
+        "sr": "135.7",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Ravi Ashwin",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 101,
+        "runs": 3032,
+        "avg": "41.3",
+        "sr": "141.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "16Y"
+      }
+    },
+    {
+      "name": "Rinku Singh",
+      "role": "Batsman",
+      "base": 50,
+      "stats": {
+        "mat": 70,
+        "runs": 4202,
+        "avg": "27.0",
+        "sr": "128.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Shardul Thakur",
+      "role": "Batsman",
+      "base": 100,
+      "stats": {
+        "mat": 54,
+        "runs": 3015,
+        "avg": "25.2",
+        "sr": "124.2",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Rahul Tripathi",
+      "role": "Batsman",
+      "base": 150,
+      "stats": {
+        "mat": 55,
+        "runs": 3533,
+        "avg": "32.4",
+        "sr": "123.4",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Hardik Pandya",
+      "role": "All-Rounder",
+      "base": 200,
+      "stats": {
+        "mat": 43,
+        "runs": 191,
+        "avg": "11.8",
+        "sr": "15.6",
+        "wkts": 55,
+        "econ": "9.1",
+        "exp": "5Y"
+      }
+    },
+    {
+      "name": "Ravindra Jadeja",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 91,
+        "runs": 3584,
+        "avg": "25.6",
+        "sr": "139.5",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "9Y"
+      }
+    },
+    {
+      "name": "Kuldeep Yadav",
+      "role": "All-Rounder",
+      "base": 200,
+      "stats": {
+        "mat": 184,
+        "runs": 3219,
+        "avg": "34.7",
+        "sr": "146.8",
+        "wkts": 136,
+        "econ": "9.5",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "Deepak Chahar",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 156,
+        "runs": 2377,
+        "avg": "33.2",
+        "sr": "131.3",
+        "wkts": 117,
+        "econ": "8.1",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Andre Russell",
+      "role": "All-Rounder",
+      "base": 150,
+      "stats": {
+        "mat": 164,
+        "runs": 2734,
+        "avg": "28.7",
+        "sr": "151.8",
+        "wkts": 89,
+        "econ": "8.6",
+        "exp": "7Y"
+      }
+    },
+    {
+      "name": "MS Dhoni",
+      "role": "Wicketkeeper",
+      "base": 200,
+      "stats": {
+        "mat": 119,
+        "runs": 109,
+        "avg": "10.0",
+        "sr": "19.1",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Sanju Samson",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 62,
+        "runs": 278,
+        "avg": "14.1",
+        "sr": "15.6",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "10Y"
+      }
+    },
+    {
+      "name": "Rishabh Pant",
+      "role": "Wicketkeeper",
+      "base": 200,
+      "stats": {
+        "mat": 143,
+        "runs": 3414,
+        "avg": "28.4",
+        "sr": "124.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "6Y"
+      }
+    },
+    {
+      "name": "Ishan Kishan",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 57,
+        "runs": 3393,
+        "avg": "34.4",
+        "sr": "129.9",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "8Y"
+      }
+    },
+    {
+      "name": "Jos Buttler",
+      "role": "Wicketkeeper",
+      "base": 150,
+      "stats": {
+        "mat": 94,
+        "runs": 1736,
+        "avg": "31.8",
+        "sr": "143.2",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "13Y"
+      }
+    },
+    {
+      "name": "Suryakumar Yadav",
+      "role": "Wicketkeeper",
+      "base": 100,
+      "stats": {
+        "mat": 66,
+        "runs": 1819,
+        "avg": "29.5",
+        "sr": "134.8",
+        "wkts": 0,
+        "econ": "0.0",
+        "exp": "7Y"
+      }
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Auction Pro | Live Arena</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <div class="bg-glow"></div>
+
+    <!-- 1. Lobby Screen -->
+    <div id="lobby-screen" class="screen">
+        <div class="card-blur">
+            <h1 class="bebas-font" style="font-size: 80px; color: var(--primary-gold); margin-bottom: 20px;">AUCTION ARENA</h1>
+            
+            <div id="creation-flow">
+                <p style="margin-bottom: 20px; opacity: 0.7;">SELECT AUCTION CATEGORY</p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 25px;">
+                    <button class="type-btn active" onclick="selectAuctionType(this, 'IPL')">IPL AUCTION</button>
+                    <button class="type-btn" onclick="selectAuctionType(this, 'INT_T20')">INTL T20</button>
+                    <button class="type-btn" onclick="selectAuctionType(this, 'TEST')">TEST CRICKET</button>
+                    <button class="type-btn" onclick="selectAuctionType(this, 'LEGENDS')">LEGENDS</button>
+                    <button class="type-btn" style="grid-column: span 2;" onclick="selectAuctionType(this, 'MEGA')">MEGA AUCTION (150+ PLAYERS)</button>
+                </div>
+
+                <button class="btn-primary" onclick="createRoom()">CREATE NEW ROOM</button>
+            </div>
+
+            <div id="joining-flow" style="display: none;">
+                <h2 id="join-room-title" class="bebas-font" style="font-size: 40px; margin-bottom: 20px;">JOINING ROOM</h2>
+                <input type="text" id="player-name" placeholder="Enter Your Name" class="pro-input">
+                <select id="team-select" class="pro-input">
+                    <option value="RCB">Royal Challengers Bangalore</option>
+                    <option value="CSK">Chennai Super Kings</option>
+                    <option value="MI">Mumbai Indians</option>
+                    <option value="KKR">Kolkata Knight Riders</option>
+                    <option value="GT">Gujarat Titans</option>
+                    <option value="LSG">Lucknow Super Giants</option>
+                    <option value="PBKS">Punjab Kings</option>
+                    <option value="SRH">Sunrisers Hyderabad</option>
+                    <option value="DC">Delhi Capitals</option>
+                    <option value="RR">Rajasthan Royals</option>
+                    <option value="AUS">Team Australia</option>
+                    <option value="ENG">Team England</option>
+                    <option value="PAK">Team Pakistan</option>
+                    <option value="SA">Team South Africa</option>
+                </select>
+                <button class="btn-primary" onclick="joinRoom()">JOIN LOBBY</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Settings Screen (Lobby) -->
+    <div id="settings-screen" class="screen" style="display: none;">
+        <div class="card-blur">
+            <h2 class="bebas-font" style="font-size: 50px; margin-bottom: 10px;">ROOM LOBBY</h2>
+            <div id="waiting-players" style="margin-bottom: 20px; color: var(--success-green); font-weight: 700;">Players: 0</div>
+            
+            <div id="players-list" style="margin-bottom: 30px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+                <!-- Players icons/names -->
+            </div>
+
+            <div id="host-controls" style="display: none;">
+                <div style="text-align: left; margin-bottom: 15px;">
+                    <label style="font-size: 11px; opacity: 0.6;">STARTING PURSE (₹ Lakhs)</label>
+                    <input type="number" id="input-purse" value="10000" class="pro-input">
+                </div>
+                <div style="text-align: left; margin-bottom: 25px;">
+                    <label style="font-size: 11px; opacity: 0.6;">BID TIMER (Seconds)</label>
+                    <input type="number" id="input-timer" value="15" class="pro-input">
+                </div>
+                <button class="btn-primary" onclick="startAuctionGame()">START LIVE AUCTION</button>
+            </div>
+
+            <div id="player-waiting-msg" style="display: none; padding: 20px; background: rgba(255,255,255,0.05); border-radius: 15px;">
+                <p>WAITING FOR HOST TO START...</p>
+            </div>
+
+            <div style="margin-top: 30px; padding: 15px; background: rgba(0,0,0,0.4); border-radius: 15px;">
+                <p style="font-size: 10px; opacity: 0.5; margin-bottom: 5px;">SHARE LINK</p>
+                <span id="room-link" style="color: var(--secondary-blue); font-size: 14px; font-weight: 600;">http://localhost:3000/?room=5ZEBRS</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Main Auction App -->
+    <div id="app-container" class="app-container" style="display: none;">
+        <header class="header">
+            <div class="logo-container">
+                <div class="live-indicator">LIVE</div>
+                <div class="logo">AUCTION PRO</div>
+            </div>
+            
+            <div id="auction-round" style="font-family: 'Bebas Neue', sans-serif; font-size: 24px; color: var(--primary-gold);">ROUND: BOWLERS</div>
+            
+            <div class="header-actions" style="display: flex; gap: 15px; align-items: center;">
+                <button class="icon-btn" onclick="toggleSettingsMenu()">⚙️</button>
+                <div id="host-live-controls" class="host-controls" style="display: none; gap: 10px;">
+                    <button id="btn-pause" onclick="togglePause()" class="control-mini-btn">⏸</button>
+                    <button id="btn-stop" onclick="stopAuction()" class="control-mini-btn stop">⏹</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Left Panel: Standings -->
+        <aside class="panel">
+            <div class="panel">
+                <h3 class="bebas-font" style="color: var(--primary-gold); margin-bottom: 15px;">MY STRATEGY 📈</h3>
+                <div id="strategy-stats" class="strategy-grid">
+                    <div class="strat-item">
+                        <span class="strat-label">BUDGET</span>
+                        <span id="strat-budget" class="strat-value">₹ 10000L</span>
+                    </div>
+                    <div class="strat-item">
+                        <span class="strat-label">PLAYERS</span>
+                        <span id="strat-count" class="strat-value">0</span>
+                    </div>
+                </div>
+                <div class="role-bars">
+                    <div class="role-bar-container">
+                        <span class="role-label">BAT</span>
+                        <div class="role-progress"><div id="bar-bat" class="role-fill" style="width: 0%"></div></div>
+                    </div>
+                    <div class="role-bar-container">
+                        <span class="role-label">BOWL</span>
+                        <div class="role-progress"><div id="bar-bowl" class="role-fill" style="width: 0%"></div></div>
+                    </div>
+                    <div class="role-bar-container">
+                        <span class="role-label">AR</span>
+                        <div class="role-progress"><div id="bar-ar" class="role-fill" style="width: 0%"></div></div>
+                    </div>
+                </div>
+                <div id="ai-advice" class="ai-box">
+                    Waiting for auction to start...
+                </div>
+                
+                <div class="team-powers">
+                    <div class="power-item">
+                        <div class="power-header"><span>BATTING POWER</span><span id="bat-power">0%</span></div>
+                        <div class="power-progress"><div id="bar-bat-power" class="power-fill bat-glow" style="width: 0%"></div></div>
+                    </div>
+                    <div class="power-item">
+                        <div class="power-header"><span>BOWLING POWER</span><span id="bowl-power">0%</span></div>
+                        <div class="power-progress"><div id="bar-bowl-power" class="power-fill bowl-glow" style="width: 0%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Audio Elements -->
+            <audio id="sound-stadium" loop src="https://assets.mixkit.co/active_storage/sfx/2561/2561-preview.mp3"></audio>
+            <audio id="sound-hammer" src="https://assets.mixkit.co/active_storage/sfx/2555/2555-preview.mp3"></audio>
+            <audio id="sound-win" src="https://assets.mixkit.co/active_storage/sfx/2014/2014-preview.mp3"></audio>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h3 class="bebas-font">TEAM STANDINGS</h3>
+                    <span class="purse-label">PURSE</span>
+                </div>
+            <div id="team-standings" style="padding-top: 20px;">
+                <!-- Team items injected here -->
+            </div>
+            <div style="padding: 20px; border-top: 1px solid var(--glass-border);">
+                <button class="btn-outline" onclick="showAllSquads()">📋 VIEW ALL SQUADS</button>
+            </div>
+        </aside>
+
+        <!-- Center: Auction Stage -->
+        <main class="auction-stage">
+            <div class="player-card stats-card">
+                <div class="timer-track"><div id="timer" class="timer-bar"></div></div>
+                <div class="player-header-section">
+                    <div id="p-role-badge" class="player-role-badge">ALL-ROUNDER</div>
+                    <div class="live-badge">
+                        <span id="current-price" class="live-price">₹ 0L</span>
+                        <span id="current-bidder" class="live-bidder">STARTING BID</span>
+                    </div>
+                </div>
+                <div class="player-name-section">
+                    <h2 id="p-name" class="player-name">VIRAT KOHLI</h2>
+                    <div id="p-base" class="player-base-price">BASE: ₹200L</div>
+                </div>
+                <div class="player-stats-grid">
+                    <div class="stat-item"><div id="stat-mat" class="stat-val">200</div><div class="stat-label">MATCHES</div></div>
+                    <div class="stat-item"><div id="stat-runs" class="stat-val">6000</div><div class="stat-label">RUNS</div></div>
+                    <div class="stat-item"><div id="stat-avg" class="stat-val">35.5</div><div class="stat-label">BAT AVG</div></div>
+                    <div class="stat-item"><div id="stat-sr" class="stat-val">130.5</div><div class="stat-label">BAT S/R</div></div>
+                    <div class="stat-item"><div id="stat-wkts" class="stat-val">0</div><div class="stat-label">WICKETS</div></div>
+                    <div class="stat-item"><div id="stat-econ" class="stat-val">0</div><div class="stat-label">ECONOMY</div></div>
+                </div>
+                <div class="player-exp-bar">
+                    <span id="stat-exp" class="exp-text">EXP: 16 YEARS</span>
+                </div>
+            </div>
+
+            <div class="bidding-area">
+                <div class="bid-controls">
+                    <button class="bid-btn" onclick="placeBid(20)">+ 20L</button>
+                    <button class="bid-btn" onclick="placeBid(50)">+ 50L</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Panel: Activity & Chat -->
+        <aside class="panel">
+            <div class="panel-header">LIVE FEED</div>
+            <div id="activity-log" class="scroll-list" style="height: 150px;">
+                <!-- Activity items -->
+            </div>
+            
+            <div class="panel-header" style="border-top: 1px solid var(--glass-border);">LIVE CHAT</div>
+            <div id="chat-messages" class="scroll-list" style="height: 150px;">
+                <!-- Chat messages -->
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Type a message..." onkeypress="if(event.key === 'Enter') sendChat()">
+                <button onclick="sendChat()">🚀</button>
+            </div>
+            <div style="padding: 15px; border-top: 1px solid var(--glass-border);">
+                <button class="btn-outline" onclick="showPlayerList()">📂 FULL PLAYER LIST</button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Modals & Overlays -->
+    <div id="settings-overlay" class="modal-overlay" style="display: none;">
+        <div class="modal-content card-blur">
+            <div class="modal-header">
+                <h2 class="bebas-font">AUCTION SETTINGS</h2>
+                <button class="close-btn" onclick="toggleSettingsMenu()">×</button>
+            </div>
+            <div class="settings-body" style="text-align: left; padding: 20px 0;">
+                <div id="host-only-settings" style="display: none;">
+                    <div class="setting-item">
+                        <label>TIMER (SECONDS)</label>
+                        <select id="settings-timer" class="pro-input" onchange="updateLiveConfig()">
+                            <option value="5">5 SECONDS</option>
+                            <option value="10">10 SECONDS</option>
+                            <option value="15" selected>15 SECONDS</option>
+                            <option value="30">30 SECONDS</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <label>TOTAL PURSE (₹ LAKHS)</label>
+                        <input type="number" id="settings-purse" class="pro-input" value="10000" onchange="updateLiveConfig()">
+                    </div>
+                </div>
+                <p id="guest-settings-msg" style="opacity: 0.5; font-size: 14px;">Only the host can modify auction settings.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="list-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content card-blur big">
+            <div class="modal-header">
+                <h2 class="bebas-font">REMAINING PLAYERS</h2>
+                <button class="close-btn" onclick="closeModal('list-modal')">×</button>
+            </div>
+            <div id="player-list-container" class="scroll-list">
+                <!-- Players will be listed here -->
+            </div>
+        </div>
+    </div>
+
+    <div id="squads-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content card-blur big">
+            <div class="modal-header">
+                <h2 class="bebas-font">TEAM SQUADS</h2>
+                <button class="close-btn" onclick="closeModal('squads-modal')">×</button>
+            </div>
+            <div id="all-squads-container" class="scroll-list grid-squads">
+                <!-- Squads will be listed here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Sold Overlay -->
+    <div id="sold-modal" class="sold-modal">
+        <div class="hammer-anim">🔨</div>
+        <h1 id="sold-title" class="sold-title">SOLD!</h1>
+        <div id="sold-details" style="text-align: center;">
+            <h2 id="sold-player-name" style="font-size: 50px; color: white;">VIRAT KOHLI</h2>
+            <div style="margin: 20px 0; height: 2px; width: 100px; background: var(--primary-gold); margin: 20px auto;"></div>
+            <h3 id="sold-team-name" style="font-size: 30px; color: var(--secondary-blue);">ROYAL CHALLENGERS BANGALORE</h3>
+            <h4 id="sold-price" style="font-size: 40px; color: var(--success-green); margin-top: 10px;">₹ 1500L</h4>
+        </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="result-screen" class="screen" style="display: none;">
+        <div class="card-blur" style="max-width: 800px; width: 90%;">
+            <h1 class="bebas-font" style="font-size: 80px; color: var(--success-green);">AUCTION COMPLETE</h1>
+            <div id="winner-display" style="margin: 40px 0;">
+                <!-- Final results -->
+            </div>
+            <div style="display: flex; gap: 20px; justify-content: center;">
+                <button class="btn-primary" style="background: var(--secondary-blue);" onclick="simulateTournament()">🏆 SIMULATE TOURNAMENT</button>
+                <button class="btn-outline" onclick="location.reload()">START NEW SESSION</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
