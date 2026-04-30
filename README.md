@@ -1,6 +1,6 @@
 # Cricket Auction App
 
-A real-time multiplayer cricket auction application built with Node.js, Express, and Socket.io. This project combines a live auction interface with team management, bidding logic, and custom player data to simulate a realistic auction experience.
+A real-time multiplayer cricket auction application built with **C datastructures backend** and **Node.js + Socket.io web frontend**. This project combines core datastructure implementations (hash tables, linked lists) with a live auction interface for team management and player bidding.
 
 ## 🚀 Features
 
@@ -10,10 +10,18 @@ A real-time multiplayer cricket auction application built with Node.js, Express,
 - Player bidding with countdown timer and buyout logic
 - Team budget tracking and squad assignment
 - In-app chat and live commentary simulation
-- Static web UI served through Express
+- C-based backend with optimized datastructures
 
 ## 💻 Tech stack
 
+**Backend (Data Structures):**
+- C language
+- Hash tables (`hash_table.c`)
+- Linked lists (`linked_list.c`)
+- Custom data structures (`data_structures.h`)
+- Auction logic and player management
+
+**Frontend (Web):**
 - Node.js
 - Express
 - Socket.io
@@ -26,7 +34,9 @@ A real-time multiplayer cricket auction application built with Node.js, Express,
 - `index.html` — main auction UI
 - `index.css` — styling for the auction interface
 - `players.json` — auction player data source
-- `src/`, `include/`, `data/` — additional project files and C source code included in the repo
+- `src/` — C source files (auction.c, player.c, team.c, hash_table.c, linked_list.c, etc.)
+- `include/` — C header files with datastructure definitions
+- `data/` — player data files
 
 ## ⚡ Run locally
 
@@ -60,6 +70,7 @@ http://localhost:3000
 
 - The app uses `players.json` to load auction player information.
 - The web interface is served from the project root using Express.
+- The C backend provides optimized datastructure handling for player and team management.
 
 ## 🔍 Previewing the app
 
@@ -71,4 +82,4 @@ This project runs on a Node.js server, so it is not directly previewable through
 
 ## 🤝 Contribution
 
-If you want to improve the auction logic, player data, or UI, feel free to fork the repository and submit a pull request.
+If you want to improve the auction logic, datastructure implementation, or UI, feel free to fork the repository and submit a pull request.
